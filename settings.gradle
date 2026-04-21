@@ -1,0 +1,2 @@
+rootProject.name = 'ticketing-system'
+include("ms-identity", "ms-order", "ms-inventory", "bff-web", "common-lib")
