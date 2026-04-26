@@ -25,4 +25,10 @@ public class CommonConstants {
     public static final String X_REQUEST_ID = "X-Request-ID";
     public static final String AUTHORIZATION = "Authorization";
   }
+
+  @NoArgsConstructor(access = lombok.AccessLevel.PRIVATE)
+  public static final class PageConstants {
+    public static final String DEFAULT_PAGE_SIZE = "20";
+    public static final String DEFAULT_PAGE = "0";
+  }
 }

@@ -15,7 +15,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 @RequestMapping("/api/v1/private/bff-web/inventory")
 @RequiredArgsConstructor
-public class InventoryController {
+public class InventoryPrivateController {
 
   private final InventoryService inventoryService;
 
